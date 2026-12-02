@@ -2326,15 +2326,9 @@ def page_track():
     missing_case = ss.pop("qr_missing", None)
     if missing_case:
         st.markdown(f'<div class="banner">{t("case_not_here", c=html.escape(missing_case))}</div>', unsafe_allow_html=True)
-    if not ss.cases:
-        st.markdown(f'<div class="empty">{t("track_empty")}</div>', unsafe_allow_html=True)
-        st.caption(t("track_note_db" if DB is not None else "track_note"))
-        audit_panel()
-        return
-
-    followup_panel()
-
-    if ss.doctor and ss.deleted:  # silinen vakalar yalnızca hekime görünür, geri alınabilir
+    def deleted_panel():  # silinen vakalar yalnızca hekime görünür, geri alınabilir
+        if not (ss.doctor and ss.deleted):
+            return
         with st.expander(t("del_list", n=len(ss.deleted)), icon=":material/delete:"):
             st.caption(t("del_list_note"))
             for dcid, drec in sorted(ss.deleted.items(), key=lambda kv: -kv[1]["ts"]):
@@ -2343,6 +2337,16 @@ def page_track():
                             unsafe_allow_html=True)
                 d2.button(t("del_restore"), icon=":material/restore:", key=f"restore_{dcid}", width="stretch",
                           on_click=restore_case, args=(dcid,))
+
+    if not ss.cases:
+        st.markdown(f'<div class="empty">{t("track_empty")}</div>', unsafe_allow_html=True)
+        st.caption(t("track_note_db" if DB is not None else "track_note"))
+        deleted_panel()  # son vaka silinse bile geri alınabilsin
+        audit_panel()
+        return
+
+    followup_panel()
+    deleted_panel()
 
     # karşılaştırma
     ids = list(ss.cases)

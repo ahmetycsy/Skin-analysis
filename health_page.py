@@ -225,6 +225,10 @@ def render_share(url: str):
 # ---------------------------------------------------------------- sürüm notları (Model → Sürüm notları)
 # En yeni en üstte. Etiket: model / site / safety / eval. Yeni değişiklikte en üste bir giriş ekleyin.
 RELEASE_NOTES = [
+    ("02.12.2026", [
+        ("site", "Hekim, listedeki son vakayı silse de \"Silinen vakalar\" bölümü görünüyor ve vaka geri alınabiliyor (sistem testinde bulunan hata).",
+                 "A physician can now restore a case even after deleting the last case in the list (bug found in system testing)."),
+    ]),
     ("29.11.2026", [
         ("site", "Hekim modunda da örnek vaka (klinik + dermoskopik); örnek seçilince hasta bilgileri otomatik doluyor.",
                  "Sample cases in physician mode too (clinical + dermoscopic); choosing a sample fills in the patient details."),
