@@ -1,0 +1,240 @@
+{
+ "n_photos": 433,
+ "n_risky": 343,
+ "temperature": 0.7627,
+ "current_rule": "type",
+ "single": {
+  "type": {
+   "orig": {
+    "tanı değişti %": 0.0,
+    "yönlendirme değişti %": 0.0,
+    "Macro F1 (6 sınıf)": 0.6679704386833651,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 25.86605080831409,
+    "sınırda %": 19.168591224018474,
+    "NV tahmini": 52
+   },
+   "jpeg60": {
+    "tanı değişti %": 4.849884526558892,
+    "yönlendirme değişti %": 8.314087759815243,
+    "Macro F1 (6 sınıf)": 0.676240739587623,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 28.888888888888886,
+    "öncelikli %": 27.48267898383372,
+    "sınırda %": 18.244803695150118,
+    "NV tahmini": 54
+   },
+   "dark": {
+    "tanı değişti %": 5.542725173210162,
+    "yönlendirme değişti %": 7.159353348729793,
+    "Macro F1 (6 sınıf)": 0.6581940965337388,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 25.86605080831409,
+    "sınırda %": 19.861431870669747,
+    "NV tahmini": 49
+   },
+   "warm": {
+    "tanı değişti %": 11.316397228637413,
+    "yönlendirme değişti %": 11.085450346420323,
+    "Macro F1 (6 sınıf)": 0.6214797229364898,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 22.170900692840647,
+    "sınırda %": 16.859122401847575,
+    "NV tahmini": 48
+   },
+   "shift": {
+    "tanı değişti %": 14.087759815242496,
+    "yönlendirme değişti %": 14.087759815242496,
+    "Macro F1 (6 sınıf)": 0.6655215335565241,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 25.555555555555554,
+    "öncelikli %": 28.63741339491917,
+    "sınırda %": 21.939953810623557,
+    "NV tahmini": 51
+   },
+   "zoom60_reflect": {
+    "tanı değişti %": 22.632794457274827,
+    "yönlendirme değişti %": 20.092378752886837,
+    "Macro F1 (6 sınıf)": 0.6017588110260018,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 42.22222222222222,
+    "öncelikli %": 19.630484988452658,
+    "sınırda %": 16.397228637413395,
+    "NV tahmini": 43
+   },
+   "zoom60_fabric": {
+    "tanı değişti %": 46.65127020785219,
+    "yönlendirme değişti %": 33.02540415704388,
+    "Macro F1 (6 sınıf)": 0.37947259382366977,
+    "kaçırılan riskli %": 10.204081632653061,
+    "iyi huylu sevk %": 42.22222222222222,
+    "öncelikli %": 23.556581986143186,
+    "sınırda %": 31.177829099307157,
+    "NV tahmini": 141
+   },
+   "zoom40_fabric": {
+    "tanı değişti %": 66.74364896073904,
+    "yönlendirme değişti %": 47.34411085450346,
+    "Macro F1 (6 sınıf)": 0.18408950864506723,
+    "kaçırılan riskli %": 24.78134110787172,
+    "iyi huylu sevk %": 28.888888888888886,
+    "öncelikli %": 18.013856812933028,
+    "sınırda %": 29.79214780600462,
+    "NV tahmini": 241
+   }
+  },
+  "total": {
+   "orig": {
+    "tanı değişti %": 0.0,
+    "yönlendirme değişti %": 0.0,
+    "Macro F1 (6 sınıf)": 0.6679704386833651,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 55.19630484988453,
+    "sınırda %": 7.390300230946882,
+    "NV tahmini": 52
+   },
+   "jpeg60": {
+    "tanı değişti %": 4.849884526558892,
+    "yönlendirme değişti %": 6.466512702078522,
+    "Macro F1 (6 sınıf)": 0.676240739587623,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 28.888888888888886,
+    "öncelikli %": 53.5796766743649,
+    "sınırda %": 6.235565819861432,
+    "NV tahmini": 54
+   },
+   "dark": {
+    "tanı değişti %": 5.542725173210162,
+    "yönlendirme değişti %": 4.618937644341801,
+    "Macro F1 (6 sınıf)": 0.6581940965337388,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 53.81062355658198,
+    "sınırda %": 6.235565819861432,
+    "NV tahmini": 49
+   },
+   "warm": {
+    "tanı değişti %": 11.316397228637413,
+    "yönlendirme değişti %": 7.159353348729793,
+    "Macro F1 (6 sınıf)": 0.6214797229364898,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 26.666666666666668,
+    "öncelikli %": 52.19399538106235,
+    "sınırda %": 6.235565819861432,
+    "NV tahmini": 48
+   },
+   "shift": {
+    "tanı değişti %": 14.087759815242496,
+    "yönlendirme değişti %": 9.930715935334874,
+    "Macro F1 (6 sınıf)": 0.6655215335565241,
+    "kaçırılan riskli %": 0.2915451895043732,
+    "iyi huylu sevk %": 25.555555555555554,
+    "öncelikli %": 57.96766743648961,
+    "sınırda %": 6.235565819861432,
+    "NV tahmini": 51
+   },
+   "zoom60_reflect": {
+    "tanı değişti %": 22.632794457274827,
+    "yönlendirme değişti %": 20.323325635103924,
+    "Macro F1 (6 sınıf)": 0.6017588110260018,
+    "kaçırılan riskli %": 0.5830903790087464,
+    "iyi huylu sevk %": 42.22222222222222,
+    "öncelikli %": 41.339491916859124,
+    "sınırda %": 8.545034642032332,
+    "NV tahmini": 43
+   },
+   "zoom60_fabric": {
+    "tanı değişti %": 46.65127020785219,
+    "yönlendirme değişti %": 32.33256351039261,
+    "Macro F1 (6 sınıf)": 0.37947259382366977,
+    "kaçırılan riskli %": 10.204081632653061,
+    "iyi huylu sevk %": 42.22222222222222,
+    "öncelikli %": 60.27713625866051,
+    "sınırda %": 19.399538106235568,
+    "NV tahmini": 141
+   },
+   "zoom40_fabric": {
+    "tanı değişti %": 66.74364896073904,
+    "yönlendirme değişti %": 45.49653579676674,
+    "Macro F1 (6 sınıf)": 0.18408950864506723,
+    "kaçırılan riskli %": 24.78134110787172,
+    "iyi huylu sevk %": 28.888888888888886,
+    "öncelikli %": 45.26558891454965,
+    "sınırda %": 25.17321016166282,
+    "NV tahmini": 241
+   }
+  }
+ },
+ "multiscale": {
+  "warm": {
+   "single": {
+    "tanı değişti %": 13.200000000000001,
+    "yönlendirme değişti %": 13.200000000000001,
+    "Macro F1 (6 sınıf)": 0.5413417165943918,
+    "kaçırılan riskli %": 1.0204081632653061,
+    "iyi huylu sevk %": 22.22222222222222,
+    "öncelikli %": 22.0,
+    "sınırda %": 16.8,
+    "NV tahmini": 29
+   },
+   "multiscale": {
+    "tanı değişti %": 13.200000000000001,
+    "yönlendirme değişti %": 10.4,
+    "Macro F1 (6 sınıf)": 0.559973056470255,
+    "kaçırılan riskli %": 1.0204081632653061,
+    "iyi huylu sevk %": 35.18518518518518,
+    "öncelikli %": 27.200000000000003,
+    "sınırda %": 22.8,
+    "NV tahmini": 32
+   }
+  },
+  "zoom60_fabric": {
+   "single": {
+    "tanı değişti %": 47.599999999999994,
+    "yönlendirme değişti %": 35.199999999999996,
+    "Macro F1 (6 sınıf)": 0.3312391793180292,
+    "kaçırılan riskli %": 12.755102040816327,
+    "iyi huylu sevk %": 38.88888888888889,
+    "öncelikli %": 22.8,
+    "sınırda %": 30.4,
+    "NV tahmini": 88
+   },
+   "multiscale": {
+    "tanı değişti %": 22.400000000000002,
+    "yönlendirme değişti %": 18.0,
+    "Macro F1 (6 sınıf)": 0.46833076426119313,
+    "kaçırılan riskli %": 0.5102040816326531,
+    "iyi huylu sevk %": 25.925925925925924,
+    "öncelikli %": 24.4,
+    "sınırda %": 22.400000000000002,
+    "NV tahmini": 51
+   }
+  },
+  "zoom40_fabric": {
+   "single": {
+    "tanı değişti %": 65.60000000000001,
+    "yönlendirme değişti %": 52.800000000000004,
+    "Macro F1 (6 sınıf)": 0.18484569289211114,
+    "kaçırılan riskli %": 28.57142857142857,
+    "iyi huylu sevk %": 31.48148148148148,
+    "öncelikli %": 18.4,
+    "sınırda %": 29.599999999999998,
+    "NV tahmini": 143
+   },
+   "multiscale": {
+    "tanı değişti %": 46.0,
+    "yönlendirme değişti %": 32.0,
+    "Macro F1 (6 sınıf)": 0.333083343424223,
+    "kaçırılan riskli %": 10.714285714285714,
+    "iyi huylu sevk %": 33.33333333333333,
+    "öncelikli %": 20.4,
+    "sınırda %": 34.8,
+    "NV tahmini": 97
+   }
+  }
+ }
+}
